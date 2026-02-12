@@ -1,0 +1,31 @@
+{
+  "name": "backend-developer-assignment",
+  "version": "1.0.0",
+  "description": "Scalable REST API with Authentication & Role-Based Access Control",
+  "main": "backend/src/index.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install && cd ..",
+    "backend": "cd backend && npm start",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend\""
+  },
+  "keywords": [
+    "api",
+    "rest",
+    "jwt",
+    "authentication",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
